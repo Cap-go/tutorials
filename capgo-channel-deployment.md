@@ -73,7 +73,7 @@ export default config
 
 ## Step 3 — Create Your Channels
 
-Log in to the Capgo dashboard at [web.capgo.app](https://web.capgo.app) and navigate to your app.
+Log in to the Capgo dashboard at [console.capgo.app](https://console.capgo.app) and navigate to your app.
 
 Under **Channels**, create three channels:
 
